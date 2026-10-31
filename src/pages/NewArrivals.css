@@ -1,0 +1,31 @@
+.void-black-bg {
+    background-color: var(--void-black);
+}
+
+.void-lime-bg {
+    background-color: var(--void-lime);
+}
+
+.void-white-bg {
+    background-color: var(--void-white);
+}
+
+.void-black {
+    color: var(--void-black);
+}
+
+.void-lime {
+    color: var(--void-lime);
+}
+
+.void-white {
+    color: var(--void-white);
+}
+
+.void-graphite {
+    color: var(--void-graphite);
+}
+
+.void-grey {
+    color: var(--void-grey);
+}

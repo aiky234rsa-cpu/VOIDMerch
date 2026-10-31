@@ -1,0 +1,27 @@
+@font-face {
+    font-family: "BarlowCondensed";
+    src: url("./assets/fonts/BarlowCondensed-Regular.ttf") format("truetype");
+    font-weight: 400;
+}
+
+@font-face {
+    font-family: "Inter";
+    src: url("./assets/fonts/Inter_28pt-Regular.ttf") format("truetype");
+    font-weight: 400;
+}
+
+:root {
+    --void-black: #111211;
+    --void-lime: #B5F04C;
+    --void-white: #E9E8E0;
+    --void-graphite: #292B26;
+    --void-grey: #A7AAA0;
+}
+
+h1,h2,h3,h4,h5,h6 {
+    font-family: "BarlowCondensed",sans-serif !important;
+}
+
+body {
+    font-family: "Inter",sans-serif !important;
+}

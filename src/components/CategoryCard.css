@@ -1,0 +1,42 @@
+.cat-card {
+    background-color: var(--void-graphite);
+    border-radius: 5px;
+}
+
+.cat-card-img {
+    border-radius: 5px;
+    aspect-ratio: 1/1;
+    object-fit: cover;
+    display: block;
+    transition: transform 0.4s ease;
+}
+
+.overflow-hidden:hover .cat-card-img {
+    transform: scale(1.08);
+}
+
+.void-lime {
+    color: var(--void-lime);
+}
+
+.void-grey {
+    color: var(--void-grey);
+}
+
+.nml-link-white {
+    text-decoration: none;
+    color: var(--void-white);
+    cursor: pointer;
+    transition: color 0.2s ease;
+}
+
+.nml-link-white:hover {
+    color: var(--void-lime);
+}
+
+.truncate {
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    max-width: 100%;
+}

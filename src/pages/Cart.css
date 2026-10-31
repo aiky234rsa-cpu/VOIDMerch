@@ -1,0 +1,73 @@
+.void-black-bg {
+    background-color: var(--void-black);
+}
+
+.void-white-bg {
+    background-color: var(--void-white);
+}
+
+.void-graphite-bg {
+    background-color: var(--void-graphite);
+} 
+
+.void-black {
+    color: var(--void-black);
+}
+
+.void-lime {
+    color: var(--void-lime);
+}
+
+.void-white {
+    color: var(--void-white);
+}
+
+.void-graphite {
+    color: var(--void-graphite);
+}
+
+.void-grey {
+    color: var(--void-grey);
+}
+
+.void-red {
+    color: red;
+}
+
+.nml-btn {
+    height: 50px;
+    min-width: 200px;
+    background-color: var(--void-lime);
+    color: var(--void-black);
+    border: 2px solid var(--void-lime);
+    border-radius: 5px;
+    transition: color 0.3s ease, background-color 0.3s ease;
+}
+
+.nml-btn:hover {
+    color: var(--void-lime);
+    background-color: transparent;
+}
+
+.cart-img {
+    border-radius: 5px;
+    aspect-ratio: 1/1;
+    object-fit: cover;
+    display: block;
+    transition: transform 0.4s ease;
+}
+
+.overflow-hidden:hover .cart-img {
+    transform: scale(1.08);
+}
+
+.nml-link-black {
+    text-decoration: none;
+    color: var(--void-black);
+    cursor: pointer;
+    transition: color 0.2s ease;
+}
+
+.nml-link-black:hover {
+    color: var(--void-lime);
+}

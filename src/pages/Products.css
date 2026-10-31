@@ -1,0 +1,49 @@
+.void-black-bg {
+    background-color: var(--void-black);
+}
+
+.void-white-bg {
+    background-color: var(--void-white);
+}
+
+.void-black {
+    color: var(--void-black);
+}
+
+.void-lime {
+    color: var(--void-lime);
+}
+
+.void-white {
+    color: var(--void-white);
+}
+
+.void-graphite {
+    color: var(--void-graphite);
+}
+
+.void-grey {
+    color: var(--void-grey);
+}
+
+input {
+    border: 2px solid var(--void-grey);
+    border-radius: 5px;
+    height: 40px;
+    padding: 10px;
+}
+
+.nml-btn {
+    height: 50px;
+    min-width: 200px;
+    background-color: var(--void-lime);
+    color: var(--void-black);
+    border: 2px solid var(--void-lime);
+    border-radius: 5px;
+    transition: color 0.3s ease, background-color 0.3s ease;
+}
+
+.nml-btn:hover {
+    color: var(--void-lime);
+    background-color: transparent;
+}

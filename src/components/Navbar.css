@@ -1,0 +1,255 @@
+.void-navbar {
+    position: relative;
+    width: 100%;
+    padding: 18px 0;
+    z-index: 1000;
+    background-color: var(--void-black);
+}
+
+.void-navbar .container-fluid {
+    row-gap: 12px;
+}
+
+.void-logo {
+    font-family: var(--font-heading, sans-serif);
+    font-size: 2rem;
+    font-weight: 800;
+    letter-spacing: -1px;
+    line-height: 1;
+    color: var(--void-white);
+    transition: color 0.3s ease;
+}
+
+.void-logo:hover {
+    color: var(--void-lime);
+}
+
+.void-logo span {
+    font-size: 0.7em;
+    vertical-align: top;
+    margin-left: 2px;
+}
+
+.void-navbar .navbar-nav {
+    gap: 8px;
+}
+
+.void-navbar .nav-link {
+    display: inline-flex;
+    align-items: center;
+    gap: 5px;
+    padding: 10px 14px;
+    font-size: 0.9rem;
+    font-weight: 500;
+    text-decoration: none;
+    border: none;
+    background: transparent;
+    color: var(--void-white);
+    transition: color 0.2s ease;
+}
+
+.void-navbar .nav-link:hover,
+.void-navbar .nav-link:focus-visible {
+    color: var(--void-lime);
+}
+
+.void-navbar .nav-link:focus,
+.void-navbar .nav-link:active,
+.void-navbar .nav-link.show {
+    color: var(--void-lime);
+}
+
+.void-navbar .dropdown-toggle::after {
+    margin-left: 4px;
+}
+
+.void-dropdown {
+    background-color: var(--void-black);
+    min-width: 190px;
+    padding: 8px;
+    margin-top: 8px !important;
+    border-radius: 8px;
+    border: 1px solid currentColor;
+}
+
+.void-dropdown .dropdown-item {
+    color: var(--void-white);
+    padding: 10px 12px;
+    border-radius: 4px;
+    font-size: 0.875rem;
+    transition: color 0.2s ease,background-color 0.2s ease;
+}
+
+.void-dropdown .dropdown-item:hover {
+    background-color: var(--void-graphite);
+    color: var(--void-lime);
+}
+
+.close-icon {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    padding: 0;
+    border: none;
+    background: transparent;
+    color: var(--void-black);
+    text-decoration: none;
+    font-size: 1.2rem;
+    cursor: pointer;
+    transition: color 0.2s ease;
+}
+
+.close-icon:hover {
+    color: var(--void-white);
+}
+
+.void-toggler {
+    padding: 2px 0 2px 8px;
+    border: none;
+    box-shadow: none !important;
+    font-size: 1.8rem;
+    line-height: 1;
+}
+
+.void-toggler:focus {
+    box-shadow: none;
+}
+
+.void-search-panel {
+    background-color: var(--void-black);
+    position: absolute;
+    top: 100%;
+    left: 0;
+    width: 100%;
+    padding: 18px 5%;
+    border-top: 1px solid var(--void-white);
+    border-bottom: 1px solid var(--void-white);
+    z-index: 1001;
+}
+
+.void-search-form {
+    display: flex;
+    align-items: center;
+    gap: 14px;
+    max-width: 900px;
+    margin: 0 auto;
+}
+
+.void-search-form input {
+    flex: 1;
+    min-width: 0;
+    padding: 10px 0;
+    border: none;
+    outline: none;
+    background: transparent;
+    color: var(--void-white);
+}
+
+.void-white {
+    color: var(--void-white);
+}
+
+.void-search-form input::placeholder {
+    color: inherit;
+    opacity: 0.6;
+}
+
+.void-search-form button {
+    padding: 8px 12px;
+    border: none;
+    background: transparent;
+    color: inherit;
+    font-family: var(--font-body, sans-serif);
+    cursor: pointer;
+}
+
+.void-search-close {
+    font-size: 1rem;
+}
+
+.void-icon-btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    padding: 0;
+    border: none;
+    background: transparent;
+    color: var(--void-white);
+    text-decoration: none;
+    font-size: 1.2rem;
+    cursor: pointer;
+    transition: color 0.2s ease;
+}
+
+.void-icon-btn:hover {
+    color: var(--void-lime)
+}
+
+@media (max-width: 991.98px) {
+    .void-navbar {
+        padding: 14px 0;
+    }
+
+    .void-logo {
+        font-size: 1.8rem;
+    }
+
+    .void-navbar .navbar-collapse {
+        flex-basis: 100%;
+        padding-top: 14px;
+    }
+
+    .void-navbar .navbar-nav {
+        align-items: stretch !important;
+        gap: 2px;
+    }
+
+    .void-navbar .nav-item,
+    .void-navbar .nav-link {
+        width: 100%;
+    }
+
+    .void-navbar .nav-link {
+        justify-content: space-between;
+        padding: 12px 4px;
+    }
+
+    .void-navbar .dropdown-menu {
+        position: static;
+        width: 100%;
+        margin: 0 0 8px !important;
+        border: none;
+        box-shadow: none;
+    }
+
+    .void-navbar .dropdown-item {
+        padding-left: 18px;
+    }
+
+    .void-search-panel {
+        padding: 14px 16px;
+    }
+
+    .void-search-form {
+        gap: 8px;
+    }
+
+    .void-search-form button {
+        padding: 8px;
+    }
+}
+
+@media (max-width: 380px) {
+    .void-mobile-icons {
+        gap: 12px !important;
+        margin-right: 12px !important;
+    }
+
+    .void-icon-btn {
+        font-size: 1.1rem;
+    }
+
+    .void-toggler {
+        font-size: 1.6rem;
+    }
+}

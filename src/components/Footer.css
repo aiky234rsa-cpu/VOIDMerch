@@ -1,0 +1,26 @@
+.void-black-bg {
+    background-color: var(--void-black);
+}
+
+.void-lime {
+    color: var(--void-lime);
+}
+
+.void-white {
+    color: var(--void-white);
+}
+
+.void-grey {
+    color: var(--void-grey);
+}
+
+.nml-link-white {
+    text-decoration: none;
+    color: var(--void-white);
+    cursor: pointer;
+    transition: color 0.2s ease;
+}
+
+.nml-link-white:hover {
+    color: var(--void-lime);
+}

@@ -1,0 +1,112 @@
+.void-black-bg {
+    background-color: var(--void-black);
+}
+
+.nml-btn {
+    height: 50px;
+    min-width: 200px;
+    background-color: var(--void-lime);
+    color: var(--void-black);
+    border: 2px solid var(--void-lime);
+    border-radius: 5px;
+    transition: color 0.3s ease, background-color 0.3s ease;
+}
+
+.nml-btn:hover {
+    color: var(--void-lime);
+    background-color: transparent;
+}
+
+.nml-btn-black {
+    height: 50px;
+    min-width: 200px;
+    background-color: var(--void-black);
+    color: var(--void-white);
+    border: 2px solid var(--void-black);
+    border-radius: 5px;
+    transition: color 0.3s ease, background-color 0.3s ease;
+}
+
+.nml-btn-black:hover {
+    color: var(--void-black);
+    background-color: transparent;
+}
+
+.void-lime-bg {
+    background-color: var(--void-lime);
+}
+
+.void-white-bg {
+    background-color: var(--void-white);
+}
+
+.void-black {
+    color: var(--void-black);
+}
+
+.void-lime {
+    color: var(--void-lime);
+}
+
+.void-white {
+    color: var(--void-white);
+}
+
+.void-graphite {
+    color: var(--void-graphite);
+}
+
+.void-grey {
+    color: var(--void-grey);
+}
+
+.pannel-container {
+    background-color: var(--void-graphite);
+    width: 100%;
+    border-radius: 10px;
+}
+
+#supportForm input,select,textarea {
+    border: 2px solid var(--void-grey);
+    border-radius: 5px;
+    height: 40px;
+    width: 100%;
+    padding: 10px;
+}
+
+.custom-accordion {
+    --bs-accordion-bg: var(--void-black);
+    --bs-accordion-active-bg: var(--void-graphite);
+    --bs-accordion-btn-focus-box-shadow: none;
+}
+
+.custom-accordion .accordion-button:not(.collapsed) {
+    background-color: var(--void-graphite);
+    color: var(--void-white);
+}
+
+.custom-accordion .accordion-button {
+    font-size: 1.3rem;
+}
+
+.custom-accordion .accordion-button::after {
+    background-image: none;
+    content: "+";
+    font-size: 24px;
+    font-weight: 400;
+    width: 24px;
+    height: 24px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    transform: none;
+}
+
+.custom-accordion .accordion-item {
+    border: 1px solid var(--void-graphite);
+}
+
+.custom-accordion .accordion-button:not(.collapsed)::after {
+    content: "−";
+    transform: none;
+}
