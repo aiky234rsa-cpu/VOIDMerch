@@ -16,15 +16,6 @@ import hoodie from "../assets/imgs/hoodie.jfif";
 import t_shirt from "../assets/imgs/t-shirt.jfif";
 import backpack from "../assets/imgs/backpack.jfif";
 
-import void_core_tee from "../assets/imgs/void-core-tee.jfif";
-import after_hour_hoodie from "../assets/imgs/after-hour-hoodie.jfif";
-import daily_carry_backpack from "../assets/imgs/daily-carry-backpack.jfif";
-import void_logo_cap from "../assets/imgs/void-logo-cap.jfif";
-import static_tee from "../assets/imgs/static-tee.jfif";
-import transit_pack from "../assets/imgs/transit-pack.jfif";
-import single_utility_gloves from "../assets/imgs/single-utility-gloves.jfif";
-import signal_bucket_hat from "../assets/imgs/signal-bucket-hat.jfif";
-
 import madeto from "../assets/imgs/madeto.jfif";
 
 function Home() {
