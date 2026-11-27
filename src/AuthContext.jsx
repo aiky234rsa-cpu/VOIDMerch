@@ -20,7 +20,7 @@ export function AuthProvider({ children }) {
     useEffect(() => {
         if (!domain) return;
         fetch(
-            `${domain}/VOIDMerch/me.php`, {
+            `${domain}/me.php`, {
             credentials: "include"
         }
         )
