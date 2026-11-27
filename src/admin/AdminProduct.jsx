@@ -24,7 +24,7 @@ function AdminProduct() {
     const imgSrc = (url) => {
         if (!url) return "";
         if (/^https?:\/\//.test(url)) return url;
-        return `${domain}/VOIDMerch${url.startsWith("/") ? "" : "/"}${url}`;
+        return `${domain}${url.startsWith("/") ? "" : "/"}${url}`;
     };
 
     const buildForm = (data) => ({

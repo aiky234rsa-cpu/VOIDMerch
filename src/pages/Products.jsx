@@ -74,7 +74,7 @@ function Products() {
 
     useEffect(() => {
         if (!domain) return;
-        fetch(`${domain}/VOIDMerch/get_products.php`)
+        fetch(`${domain}/get_products.php`)
             .then((response) => response.json())
             .then((data) => setAll(data))
             .catch(console.error)
@@ -349,7 +349,7 @@ function Products() {
                                         <ProductCard
                                             key={pro.id}
                                             link={`/product?slug=${pro.slug}`}
-                                            image={`${domain}/VOIDMerch${pro.main_image}`}
+                                            image={`${domain}${pro.main_image}`}
                                             alt={pro.name}
                                             name={pro.name}
                                             desc={pro.description}

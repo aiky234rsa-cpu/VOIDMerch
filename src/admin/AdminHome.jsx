@@ -18,7 +18,7 @@ function AdminHome() {
 
     useEffect(() => {
         if (!domain) return;
-        fetch(`${domain}/VOIDMerch/is_admin.php`, { credentials: "include" })
+        fetch(`${domain}/is_admin.php`, { credentials: "include" })
             .then(response => response.json())
             .then(data => {
                 if (data.success) {

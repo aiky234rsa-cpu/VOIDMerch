@@ -63,7 +63,7 @@ function Home() {
 
     useEffect(() => {
         if (!domain) return;
-        fetch(`${domain}/VOIDMerch/get_products.php`)
+        fetch(`${domain}/get_products.php`)
             .then((response) => response.json())
             .then((data) => setAll(data))
             .catch(console.error)

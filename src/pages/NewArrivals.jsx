@@ -26,7 +26,7 @@ function NewArrivals() {
 
     useEffect(() => {
         if (!domain) return;
-        fetch(`${domain}/VOIDMerch/get_products.php`)
+        fetch(`${domain}/get_products.php`)
             .then((response) => response.json())
             .then((data) => setAll(data))
             .catch(console.error)
@@ -70,7 +70,7 @@ function NewArrivals() {
                         {!loading && featuredProducts.map((fPro, index) => (
                             <div className="col-6 col-md-3" key={index}>
                                 <FeaturedCard
-                                    image={`${domain}/VOIDMerch${fPro.main_image}`}
+                                    image={`${domain}${fPro.main_image}`}
                                     title={fPro.name}
                                     price={fPro.price.toFixed(2)}
                                     link={`/product?slug=${fPro.slug}`}

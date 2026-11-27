@@ -44,28 +44,6 @@ function AdminSidebar({ isOpen, onClose }) {
       </div>
 
       <nav className="flex-grow-1 overflow-auto p-3">
-        {/* {sections.map((section) => (
-          <div key={section.title} className="mb-4">
-            <h6 className="admin-sidebar-title text-secondary mb-2 px-2">
-              {section.title}
-            </h6>
-
-            <ul className="list-unstyled mb-0">
-              {section.links.map((link) => (
-                <li key={link.to}>
-                  <NavLink
-                    to={link.to}
-                    end={link.end}
-                    onClick={onClose}
-                    className="admin-sidebar-link d-block rounded px-2 py-2 text-decoration-none"
-                  >
-                    <h6 className="mb-0">{link.label}</h6>
-                  </NavLink>
-                </li>
-              ))}
-            </ul>
-          </div>
-        ))} */}
         <h6 className="admin-sidebar-title void-grey mb-2 px-2">WORKSPACE</h6>
         <ul className="list-unstyled mb-0">
           <li>

@@ -47,7 +47,7 @@ function Product() {
         setProduct(null);
         setActiveImage(0);
 
-        fetch(`${domain}/VOIDMerch/get_product.php?slug=${encodeURIComponent(slug)}`)
+        fetch(`${domain}/get_product.php?slug=${encodeURIComponent(slug)}`)
             .then((response) => response.json())
             .then((data) => {
                 if (!ignore) setProduct(data);
@@ -80,7 +80,7 @@ function Product() {
         setCartProcessing(true);
 
         await fetch(
-            `${domain}/VOIDMerch/add_to_cart.php`,
+            `${domain}/add_to_cart.php`,
             {
                 method: "POST",
                 credentials: "include",
@@ -132,13 +132,13 @@ function Product() {
                             <div className="row g-3">
                                 <div className="col-md-6 p-2">
                                     <div className="overflow-hidden w-100 rounded-2 d-block mb-3 prod-bg">
-                                        <img src={`${domain}/VOIDMerch${product.images[activeImage].image_url}`} alt={product.images[activeImage].alt_text} className="img-fluid prod-card-img" />
+                                        <img src={`${domain}${product.images[activeImage].image_url}`} alt={product.images[activeImage].alt_text} className="img-fluid prod-card-img" />
                                     </div>
                                     <div className="row g-4">
                                         {product.images.map((image, index) => (
                                             <div className="col-4" key={index}>
                                                 <div className={`overflow-hidden w-100 rounded-2 d-block ${activeImage == index && "active"}`} style={{ cursor: "pointer" }} onClick={() => setActiveImage(index)}>
-                                                    <img src={`${domain}/VOIDMerch${image.image_url}`} alt={image.alt_text} className="img-fluid prod-card-img" />
+                                                    <img src={`${domain}${image.image_url}`} alt={image.alt_text} className="img-fluid prod-card-img" />
                                                 </div>
                                             </div>
                                         ))}

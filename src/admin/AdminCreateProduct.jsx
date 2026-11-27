@@ -57,7 +57,7 @@ function AdminCreateProduct() {
 
     useEffect(() => {
         if (!domain) return;
-        fetch(`${domain}/VOIDMerch/admin_product_options.php`, { credentials: "include" })
+        fetch(`${domain}/admin_product_options.php`, { credentials: "include" })
             .then((response) => {
                 if (!response.ok) throw new Error(response.status);
                 return response.json();
@@ -162,7 +162,7 @@ function AdminCreateProduct() {
             formData.append("data", JSON.stringify(payload));
             staged.forEach((s) => formData.append("images[]", s.file));
 
-            const response = await fetch(`${domain}/VOIDMerch/admin_create_product.php`, {
+            const response = await fetch(`${domain}/admin_create_product.php`, {
                 method: "POST",
                 credentials: "include",
                 body: formData,

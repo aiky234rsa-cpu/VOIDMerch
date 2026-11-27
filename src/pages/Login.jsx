@@ -50,7 +50,7 @@ function Login() {
         setProcessing(true);
 
         await fetch(
-            `${domain}/VOIDMerch/login.php`,
+            `${domain}/login.php`,
             {
                 method: "POST",
                 credentials: "include",

@@ -62,7 +62,7 @@ function Signup() {
         setProcessing(true);
 
         await fetch(
-            `${domain}/VOIDMerch/signup.php`,
+            `${domain}/signup.php`,
             {
                 method: "POST",
                 credentials: "include",

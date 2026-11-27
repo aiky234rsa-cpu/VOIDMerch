@@ -23,7 +23,7 @@ function AdminFaq() {
 
     useEffect(() => {
         if (!domain) return;
-        fetch(`${domain}/VOIDMerch/faq.php`)
+        fetch(`${domain}/faq.php`)
             .then((response) => response.json())
             .then((data) => {
                 setFaqs(data);
@@ -34,7 +34,7 @@ function AdminFaq() {
     }, [domain]);
 
     const sendAction = async (payload) => {
-        const response = await fetch(`${domain}/VOIDMerch/edit_faq.php`, {
+        const response = await fetch(`${domain}/edit_faq.php`, {
             method: "POST",
             headers: { "Content-Type": "application/json" },
             credentials: "include",

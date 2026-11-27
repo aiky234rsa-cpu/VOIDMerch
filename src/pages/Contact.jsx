@@ -21,7 +21,7 @@ function Contact() {
 
     useEffect(() => {
         if (!domain) return;
-        fetch(`${domain}/VOIDMerch/faq.php`)
+        fetch(`${domain}/faq.php`)
             .then((response => response.json()))
             .then((data) => setFaq(data))
             .catch(console.error);

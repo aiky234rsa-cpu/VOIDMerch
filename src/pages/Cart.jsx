@@ -46,7 +46,7 @@ function Cart() {
         if (!domain) return;
 
         fetch(
-            `${domain}/VOIDMerch/get_cart.php`, {
+            `${domain}/get_cart.php`, {
             credentials: "include"
         }
         )
