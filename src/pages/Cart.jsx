@@ -148,7 +148,7 @@ function Cart() {
                                                 style={{ width: imgSize, height: imgSize }}
                                             >
                                                 <img
-                                                    src={`${domain}/VOIDMerch${product.main_image}`}
+                                                    src={`${domain}${product.main_image}`}
                                                     alt={product.name}
                                                     className="cart-img"
                                                     style={{

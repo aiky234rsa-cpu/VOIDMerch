@@ -200,7 +200,7 @@ function Home() {
                         {!loading && featuredProducts.map((fPro, index) => (
                             <div className="col-md-3" key={index}>
                                 <FeaturedCard
-                                    image={`${domain}/VOIDMerch${fPro.main_image}`}
+                                    image={`${domain}${fPro.main_image}`}
                                     title={fPro.name}
                                     price={fPro.price.toFixed(2)}
                                     link={`/product?slug=${fPro.slug}`}
@@ -270,7 +270,7 @@ function Home() {
                                 }}
                             >
                                 {!loading && arrivalProducts.map((prods, index) => (
-                                    <ArrivalCard image={`${domain}/VOIDMerch${prods.main_image}`} title={prods.name} price={prods.price.toFixed(2)} link={`/product?slug=${prods.slug}`} key={index} />
+                                    <ArrivalCard image={`${domain}${prods.main_image}`} title={prods.name} price={prods.price.toFixed(2)} link={`/product?slug=${prods.slug}`} key={index} />
                                 ))}
                             </div>
                         </div>
